@@ -1,0 +1,22 @@
+[project]
+name = "document-ocr-llm-based"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "azure-ai-documentintelligence>=1.0.2",
+    "fastapi>=0.119.0",
+    "loguru>=0.7.3",
+    "openai>=2.3.0",
+    "opencv-python>=4.12.0.88",
+    "paddleocr>=3.2.0",
+    "psycopg2>=2.9.11",
+    "pydantic>=2.12.2",
+    "python-dotenv>=1.1.1",
+    "python-multipart>=0.0.20",
+    "starlette>=0.48.0",
+    "supervision>=0.26.1",
+    "ultralytics>=8.3.214",
+    "uvicorn>=0.37.0",
+]
